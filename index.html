@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Girlfriend's Day ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ff6fa8,#ffc3d9);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow-x:hidden;
+    overflow-y:auto;
+    padding:30px 15px;
+}
+
+.card{
+    width:90%;
+    max-width:700px;
+    margin:40px auto;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    padding:40px;
+    color:white;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,.2);
+}
+
+h1{
+    font-size:2.8rem;
+    margin-bottom:15px;
+}
+
+h2{
+    font-weight:400;
+    margin-bottom:25px;
+}
+
+p{
+    font-size:1.15rem;
+    line-height:1.8;
+}
+
+button{
+    margin-top:30px;
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    background:white;
+    color:#ff4b8b;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+.hidden{
+    display:none;
+    margin-top:30px;
+    animation:fade 1s ease;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.heart{
+    position:fixed;
+    bottom:-50px;
+    color:white;
+    pointer-events:none;
+    animation:float linear infinite;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(0);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
+}
+
+@media(max-width:600px){
+
+.card{
+    padding:25px;
+}
+
+h1{
+    font-size:2rem;
+}
+
+h2{
+    font-size:1.3rem;
+}
+
+p{
+    font-size:1rem;
+}
+
+button{
+    width:100%;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>❤️ Happy Girlfriend's Day ❤️</h1>
+
+<h2>For Gabi 💖</h2>
+
+<p>
+Happy Girlfriend's Day, my love.
+
+<br><br>
+
+I just wanted to remind you how much you mean to me. Every day with you brings happiness into my life, and I'm so grateful that you're part of it.
+
+<br><br>
+
+Your smile, your laugh, your kindness, and even the smallest moments we share are things I'll always treasure. Thank you for being yourself and for making my world brighter just by being in it.
+
+<br><br>
+
+No matter what life brings, I hope you always know how deeply loved and appreciated you are. You truly make my heart feel at home.
+
+❤️
+</p>
+
+<button onclick="openLetter()">Open My Heart ❤️</button>
+
+<div class="hidden" id="message">
+
+<h2>💌 A Letter From Barwar</h2>
+
+<p>
+My Dearest Gabi,
+
+<br><br>
+
+Happy Girlfriend's Day, beautiful.
+
+<br><br>
+
+Meeting you was one of the greatest blessings in my life. Thank you for all the happiness, love, and warmth you've brought into my world. Every moment with you is a memory I'll always cherish.
+
+<br><br>
+
+I admire your smile, your heart, and the wonderful person you are. You inspire me to be a better person every single day.
+
+<br><br>
+
+I know words can never fully describe how much you mean to me, but I hope you always remember this:
+
+<b>I love you with all my heart.</b>
+
+<br><br>
+
+Thank you for being my girlfriend, my happiness, and someone I can always think about with a smile.
+
+<br><br>
+
+I hope this is just one of many Girlfriend's Days we'll celebrate together.
+
+<br><br>
+
+Forever yours,
+
+<br><br>
+
+❤️ <b>Barwar</b>
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+function openLetter(){
+    document.getElementById("message").style.display="block";
+}
+
+function createHeart(){
+
+    const heart=document.createElement("div");
+
+    heart.className="heart";
+
+    heart.innerHTML="❤";
+
+    heart.style.left=Math.random()*100+"vw";
+
+    heart.style.fontSize=(15+Math.random()*25)+"px";
+
+    heart.style.animationDuration=(4+Math.random()*4)+"s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },8000);
+}
+
+setInterval(createHeart,250);
+
+</script>
+
+</body>
+</html>
